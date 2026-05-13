@@ -16,7 +16,7 @@
       "binding": "DB",
       "database_name": "urdu-s2s-state",
       // Replace with your actual D1 database_id after: wrangler d1 create urdu-s2s-state
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "database_id": "4f776818-c7b2-4f06-a066-d52530fb11d7",
       "migrations_dir": "migrations",
     },
   ],

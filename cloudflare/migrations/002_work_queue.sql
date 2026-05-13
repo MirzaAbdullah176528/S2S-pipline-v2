@@ -1,6 +1,3 @@
-ALTER TABLE sessions ADD COLUMN run_id TEXT DEFAULT 'run_default';
-ALTER TABLE sessions ADD COLUMN session_type TEXT DEFAULT 'gpu';
-
 CREATE TABLE IF NOT EXISTS runs (
   run_id TEXT PRIMARY KEY,
   started_at INTEGER DEFAULT (unixepoch()),
